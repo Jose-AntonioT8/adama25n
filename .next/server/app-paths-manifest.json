@@ -1,0 +1,7 @@
+{
+  "/dashboard/ar-history/page": "app/dashboard/ar-history/page.js",
+  "/dashboard/chatbot/page": "app/dashboard/chatbot/page.js",
+  "/dashboard/page": "app/dashboard/page.js",
+  "/dashboard/quiz/page": "app/dashboard/quiz/page.js",
+  "/page": "app/page.js"
+}

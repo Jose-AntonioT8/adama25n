@@ -1,0 +1,16 @@
+{
+  "node": {
+    "4074e40705604d1050fb6a3634bc3412ea98a0970d": {
+      "workers": {
+        "app/dashboard/chatbot/page": {
+          "moduleId": "[project]/.next-internal/server/app/dashboard/chatbot/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/ai/flows/chatbot-provides-information.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/dashboard/chatbot/page": "action-browser"
+      }
+    }
+  },
+  "edge": {}
+}
