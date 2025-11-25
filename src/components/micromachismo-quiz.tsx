@@ -1,7 +1,7 @@
 
 "use client";
 
-import { useState, useEffect } from "react";
+import { useState } from "react";
 import {
   Card,
   CardContent,
@@ -14,7 +14,7 @@ import { Button } from "@/components/ui/button";
 import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group";
 import { Label } from "@/components/ui/label";
 import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
-import { CheckCircle2, Info, RefreshCw, XCircle } from "lucide-react";
+import { CheckCircle2, RefreshCw, XCircle } from "lucide-react";
 import { Progress } from "@/components/ui/progress";
 
 const quizQuestions = [
@@ -54,12 +54,10 @@ export function MicromachismoQuiz() {
   const [score, setScore] = useState(0);
   const [answers, setAnswers] = useState<AnswerState[]>(Array(quizQuestions.length).fill({ selectedOption: null, isCorrect: null }));
   const [quizFinished, setQuizFinished] = useState(false);
-  const [radioValue, setRadioValue] = useState<string | undefined>(undefined);
 
-  const handleOptionSelect = (optionIndex: number) => {
+  const handleOptionSelect = (value: string) => {
+    const optionIndex = parseInt(value);
     if (answers[currentQuestionIndex].selectedOption !== null) return;
-    
-    setRadioValue(optionIndex.toString());
 
     const isCorrect = quizQuestions[currentQuestionIndex].options[optionIndex].isCorrect;
     if (isCorrect) {
@@ -71,7 +69,6 @@ export function MicromachismoQuiz() {
   };
 
   const handleNext = () => {
-    setRadioValue(undefined);
     if (currentQuestionIndex < quizQuestions.length - 1) {
       setCurrentQuestionIndex(currentQuestionIndex + 1);
     } else {
@@ -84,7 +81,6 @@ export function MicromachismoQuiz() {
     setScore(0);
     setAnswers(Array(quizQuestions.length).fill({ selectedOption: null, isCorrect: null }));
     setQuizFinished(false);
-    setRadioValue(undefined);
   };
 
   const progressValue = ((currentQuestionIndex + 1) / quizQuestions.length) * 100;
@@ -124,8 +120,8 @@ export function MicromachismoQuiz() {
       </CardHeader>
       <CardContent>
         <RadioGroup
-          onValueChange={(value) => handleOptionSelect(parseInt(value))}
-          value={radioValue}
+          key={currentQuestionIndex}
+          onValueChange={handleOptionSelect}
           disabled={currentAnswer.selectedOption !== null}
           className="space-y-4"
         >
@@ -155,4 +151,3 @@ export function MicromachismoQuiz() {
     </Card>
   );
 }
-
