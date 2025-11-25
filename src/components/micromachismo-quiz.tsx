@@ -84,6 +84,8 @@ export function MicromachismoQuiz() {
   const progressValue = ((currentQuestionIndex + 1) / quizQuestions.length) * 100;
   const currentQuestion = quizQuestions[currentQuestionIndex];
   const currentAnswer = answers[currentQuestionIndex];
+  const selectedOptionValue = currentAnswer.selectedOption !== null ? currentAnswer.selectedOption.toString() : undefined;
+
 
   if (quizFinished) {
     return (
@@ -119,6 +121,7 @@ export function MicromachismoQuiz() {
       <CardContent>
         <RadioGroup
           onValueChange={(value) => handleOptionSelect(parseInt(value))}
+          value={selectedOptionValue}
           disabled={currentAnswer.selectedOption !== null}
           className="space-y-4"
         >
