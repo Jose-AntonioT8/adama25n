@@ -1,6 +1,7 @@
+
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import {
   Card,
   CardContent,
@@ -53,9 +54,12 @@ export function MicromachismoQuiz() {
   const [score, setScore] = useState(0);
   const [answers, setAnswers] = useState<AnswerState[]>(Array(quizQuestions.length).fill({ selectedOption: null, isCorrect: null }));
   const [quizFinished, setQuizFinished] = useState(false);
+  const [radioValue, setRadioValue] = useState<string | undefined>(undefined);
 
   const handleOptionSelect = (optionIndex: number) => {
     if (answers[currentQuestionIndex].selectedOption !== null) return;
+    
+    setRadioValue(optionIndex.toString());
 
     const isCorrect = quizQuestions[currentQuestionIndex].options[optionIndex].isCorrect;
     if (isCorrect) {
@@ -67,6 +71,7 @@ export function MicromachismoQuiz() {
   };
 
   const handleNext = () => {
+    setRadioValue(undefined);
     if (currentQuestionIndex < quizQuestions.length - 1) {
       setCurrentQuestionIndex(currentQuestionIndex + 1);
     } else {
@@ -79,13 +84,12 @@ export function MicromachismoQuiz() {
     setScore(0);
     setAnswers(Array(quizQuestions.length).fill({ selectedOption: null, isCorrect: null }));
     setQuizFinished(false);
+    setRadioValue(undefined);
   };
 
   const progressValue = ((currentQuestionIndex + 1) / quizQuestions.length) * 100;
   const currentQuestion = quizQuestions[currentQuestionIndex];
   const currentAnswer = answers[currentQuestionIndex];
-  const selectedOptionValue = currentAnswer.selectedOption !== null ? currentAnswer.selectedOption.toString() : undefined;
-
 
   if (quizFinished) {
     return (
@@ -121,7 +125,7 @@ export function MicromachismoQuiz() {
       <CardContent>
         <RadioGroup
           onValueChange={(value) => handleOptionSelect(parseInt(value))}
-          value={selectedOptionValue}
+          value={radioValue}
           disabled={currentAnswer.selectedOption !== null}
           className="space-y-4"
         >
@@ -151,3 +155,4 @@ export function MicromachismoQuiz() {
     </Card>
   );
 }
+
