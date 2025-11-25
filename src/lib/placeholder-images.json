@@ -53,6 +53,150 @@
       "description": "Avatar for the user in the chat.",
       "imageUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxwZXJzb24lMjBpY29ufGVufDB8fHx8MTc2Mzk5MzQ5MHww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "person icon"
+    },
+    {
+      "id": "marie-curie",
+      "description": "Portrait of Marie Curie.",
+      "imageUrl": "https://images.unsplash.com/photo-1618053448748-b7251851d014?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx3b21hbiUyMHNjaWVudGlzdHxlbnwwfHx8fDE3NjM5Njg4NjB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman scientist"
+    },
+    {
+      "id": "marie-curie-ar",
+      "description": "AR background for Marie Curie.",
+      "imageUrl": "https://images.unsplash.com/photo-1684259498992-d3d35d10129b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx2aW50YWdlJTIwbGFib3JhdG9yeXxlbnwwfHx8fDE3NjQwNjM3MzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "vintage laboratory"
+    },
+    {
+      "id": "frida-kahlo",
+      "description": "Portrait of Frida Kahlo.",
+      "imageUrl": "https://images.unsplash.com/photo-1597387653072-5d3860c5aa83?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtZXhpY2FuJTIwYXJ0aXN0fGVufDB8fHx8MTc2NDA2MzczMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mexican artist"
+    },
+    {
+      "id": "frida-kahlo-ar",
+      "description": "AR background for Frida Kahlo.",
+      "imageUrl": "https://images.unsplash.com/photo-1552845233-5e88b238e8d1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjb2xvcmZ1bCUyMGZsb3dlcnN8ZW58MHx8fHwxNzY0MDYzNzMyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "colorful flowers"
+    },
+    {
+      "id": "simone-de-beauvoir",
+      "description": "Portrait of Simone de Beauvoir.",
+      "imageUrl": "https://images.unsplash.com/photo-1590498419071-9e704b036d05?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxmcmVuY2glMjB3cml0ZXJ8ZW58MHx8fHwxNzY0MDYzNzMyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "french writer"
+    },
+    {
+      "id": "simone-de-beauvoir-ar",
+      "description": "AR background for Simone de Beauvoir.",
+      "imageUrl": "https://images.unsplash.com/photo-1559925393-8be0ec4767c8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwYXJpcyUyMGNhZmV8ZW58MHx8fHwxNzY0MDU0NzQwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "paris cafe"
+    },
+    {
+      "id": "mary-wollstonecraft",
+      "description": "Portrait of Mary Wollstonecraft.",
+      "imageUrl": "https://images.unsplash.com/photo-1724875082502-dc6fc0dc0b38?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHwxOHRoJTIwY2VudHVyeSUyMHdvbWFufGVufDB8fHx8MTc2NDA2MzczMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "18th century woman"
+    },
+    {
+      "id": "mary-wollstonecraft-ar",
+      "description": "AR background for Mary Wollstonecraft.",
+      "imageUrl": "https://images.unsplash.com/photo-1639414839192-0562f4065ffd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhbnRpcXVlJTIwYm9va3N8ZW58MHx8fHwxNzY0MDYzNzMyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "antique books"
+    },
+    {
+      "id": "jane-austen",
+      "description": "Portrait of Jane Austen.",
+      "imageUrl": "https://images.unsplash.com/photo-1572432339777-b1100f3ae34f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxyZWdlbmN5JTIwd29tYW58ZW58MHx8fHwxNzY0MDYzNzMyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "regency woman"
+    },
+    {
+      "id": "jane-austen-ar",
+      "description": "AR background for Jane Austen.",
+      "imageUrl": "https://images.unsplash.com/photo-1684929579439-2282e031732f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxlbmdsaXNoJTIwY291bnRyeXNpZGV8ZW58MHx8fHwxNzYzOTg3NjY2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "english countryside"
+    },
+    {
+      "id": "sojourner-truth",
+      "description": "Portrait of Sojourner Truth.",
+      "imageUrl": "https://images.unsplash.com/photo-1734967639108-75fdb2d88e54?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxhYm9saXRpb25pc3QlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjQwNjM3MzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abolitionist portrait"
+    },
+    {
+      "id": "sojourner-truth-ar",
+      "description": "AR background for Sojourner Truth.",
+      "imageUrl": "https://images.unsplash.com/photo-1697199973611-ebb02f98e319?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx2aW50YWdlJTIwcG9kaXVtfGVufDB8fHx8MTc2NDA2MzczMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "vintage podium"
+    },
+    {
+      "id": "harriet-tubman",
+      "description": "Portrait of Harriet Tubman.",
+      "imageUrl": "https://images.unsplash.com/photo-1596474057836-d23663ef320c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxoaXN0b3JpY2FsJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzY0MDAyNTM4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "historical portrait"
+    },
+    {
+      "id": "harriet-tubman-ar",
+      "description": "AR background for Harriet Tubman.",
+      "imageUrl": "https://images.unsplash.com/photo-1506475043624-3f8371a12b33?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxuaWdodCUyMGZvcmVzdHxlbnwwfHx8fDE3NjQwNjM3MzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "night forest"
+    },
+    {
+      "id": "katherine-johnson",
+      "description": "Portrait of Katherine Johnson.",
+      "imageUrl": "https://images.unsplash.com/photo-1511629091441-ee46146481b6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxuYXNhJTIwbWF0aGVtYXRpY2lhbnxlbnwwfHx8fDE3NjQwNjM3MzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "nasa mathematician"
+    },
+    {
+      "id": "katherine-johnson-ar",
+      "description": "AR background for Katherine Johnson.",
+      "imageUrl": "https://images.unsplash.com/photo-1758873271952-7b4f31e5fd82?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzcGFjZSUyMGNoYWxrYm9hcmR8ZW58MHx8fHwxNzY0MDYzNzMyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "space chalkboard"
+    },
+    {
+      "id": "grace-hopper",
+      "description": "Portrait of Grace Hopper.",
+      "imageUrl": "https://images.unsplash.com/photo-1664917569283-588570fb667e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y29tcHV0ZXIlMjBwaW9uZWVyfGVufDB8fHx8MTc2NDA2MzczMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "computer pioneer"
+    },
+    {
+      "id": "grace-hopper-ar",
+      "description": "AR background for Grace Hopper.",
+      "imageUrl": "https://images.unsplash.com/photo-1571845615528-6d8d60c459ef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx2aW50YWdlJTIwY29tcHV0ZXJ8ZW58MHx8fHwxNzY0MDYzNzMyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "vintage computer"
+    },
+    {
+      "id": "rachel-carson",
+      "description": "Portrait of Rachel Carson.",
+      "imageUrl": "https://images.unsplash.com/photo-1758685848602-09e52ef9c7d3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxiaW9sb2dpc3QlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjQwNjM3MzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "biologist portrait"
+    },
+    {
+      "id": "rachel-carson-ar",
+      "description": "AR background for Rachel Carson.",
+      "imageUrl": "https://images.unsplash.com/photo-1628944288388-364a7a38997b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxsdXNoJTIwbmF0dXJlfGVufDB8fHx8MTc2NDA2MzczMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "lush nature"
+    },
+    {
+      "id": "emmeline-pankhurst",
+      "description": "Portrait of Emmeline Pankhurst.",
+      "imageUrl": "https://images.unsplash.com/photo-1709985533116-61860c3e0490?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c3VmZnJhZ2V0dGUlMjBsZWFkZXJ8ZW58MHx8fHwxNzY0MDYzNzMyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "suffragette leader"
+    },
+    {
+      "id": "emmeline-pankhurst-ar",
+      "description": "AR background for Emmeline Pankhurst.",
+      "imageUrl": "https://images.unsplash.com/photo-1697183381561-0e18be75d968?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx2aW50YWdlJTIwcHJvdGVzdHxlbnwwfHx8fDE3NjQwNjM3MzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "vintage protest"
+    },
+    {
+      "id": "hypatia",
+      "description": "Portrait of Hypatia of Alexandria.",
+      "imageUrl": "https://images.unsplash.com/photo-1698844858623-f06d2ca74dad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhbmNpZW50JTIwcGhpbG9zb3BoZXJ8ZW58MHx8fHwxNzY0MDYzNzMyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ancient philosopher"
+    },
+    {
+      "id": "hypatia-ar",
+      "description": "AR background for Hypatia.",
+      "imageUrl": "https://images.unsplash.com/photo-1570779517336-c2288bc2f672?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxhbGV4YW5kcmlhJTIwbGlicmFyeXxlbnwwfHx8fDE3NjQwNjM3MzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "alexandria library"
     }
   ]
 }
