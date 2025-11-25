@@ -42,6 +42,30 @@ const quizQuestions = [
     ],
     explanation: "Asumir que el hombre es el proveedor económico ignora la independencia financiera de la mujer y perpetúa roles de género obsoletos, haciéndola sentir invisible en la transacción."
   },
+  {
+    situation: "Durante una cena con amigos, un hombre elogia a una mujer diciendo 'Eres demasiado inteligente para ser tan guapa'.",
+    options: [
+      { text: "Es un halago que combina dos cualidades positivas.", isCorrect: false },
+      { text: "Es un micromachismo que asume que belleza e inteligencia son excluyentes.", isCorrect: true },
+    ],
+    explanation: "Este 'halago' es un ejemplo de sexismo benévolo. Asume que la belleza y la inteligencia son cualidades opuestas en las mujeres, reforzando estereotipos dañinos."
+  },
+  {
+    situation: "Un padre le dice a su hija 'Deja que tu hermano lo haga, es cosa de hombres', para una tarea que no requiere fuerza física.",
+    options: [
+      { text: "Es una forma de distribuir las tareas del hogar.", isCorrect: false },
+      { text: "Limita sus capacidades y asigna roles de género sin justificación.", isCorrect: true },
+    ],
+    explanation: "Asignar tareas basadas en el género y no en la capacidad real es un micromachismo que enseña roles de género limitantes desde la infancia, socavando la confianza y la percepción de capacidad de la niña."
+  },
+  {
+    situation: "En una conversación, un hombre le explica a una mujer de forma condescendiente algo que ella ya sabe y domina.",
+    options: [
+      { text: "Solo está tratando de ser amable y compartir conocimiento.", isCorrect: false },
+      { text: "Es 'mansplaining', una actitud que menosprecia el conocimiento de la mujer.", isCorrect: true },
+    ],
+    explanation: "El 'mansplaining' ocurre cuando un hombre explica algo a una mujer de manera paternalista, asumiendo que él sabe más, incluso cuando ella es experta en el tema. Es una forma de invalidar su conocimiento."
+  }
 ];
 
 type AnswerState = {
